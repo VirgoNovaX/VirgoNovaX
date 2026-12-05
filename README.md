@@ -1,4 +1,4 @@
-# Hi, I'm VirgoLC 👋
+# Hi, I'm Ꝟ𝐢𝐫𝐠𝐨𝐍𝐨𝐯𝐚 👋
 
 I'm interested in systems administration, infrastructure, and automation. I'm learning by building projects and experimenting with technologies in my own environment.
 
