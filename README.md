@@ -30,12 +30,12 @@ A Windows desktop app for copying files and folders manually or on a schedule. T
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=VirgoNovaX&show_icons=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=79C0FF&border_color=30363D&hide_border=true"
-    alt="VirgoNova's GitHub stats"
+    src="https://github-readme-stats-fast.vercel.app/api?username=VirgoNovaX&show_icons=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=79C0FF&border_color=30363D&hide_border=true"
+    alt="VirgoNovaX's GitHub stats"
     height="170"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=VirgoNovaX&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=79C0FF&border_color=30363D&hide_border=true"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=VirgoNovaX&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=79C0FF&border_color=30363D&hide_border=true"
     alt="Most used languages"
     height="170"
   />
