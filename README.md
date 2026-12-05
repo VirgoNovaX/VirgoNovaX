@@ -9,8 +9,7 @@ A Windows desktop app for copying files and folders manually or on a schedule. T
 
 ## Technologies I've worked with
 
-**Systems & Virtualization**  
-<!-- Оставь здесь только то, с чем действительно работал -->
+**Systems & Virtualization**
 ![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D7?style=flat&logo=microsoft&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
 ![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
