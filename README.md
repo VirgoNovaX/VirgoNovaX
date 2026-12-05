@@ -4,7 +4,7 @@ I'm interested in systems administration, infrastructure, and automation. I'm le
 
 ## Featured project
 
-### [CopyScheduler](https://github.com/VirgoLC/CopyScheduler)
+### [CopyScheduler](https://github.com/VirgoNova/CopyScheduler)
 A Windows desktop app for copying files and folders manually or on a schedule. This is my first programming project, created primarily for personal use with extensive AI assistance. Feedback and bug reports are welcome.
 
 ## Technologies I've worked with
